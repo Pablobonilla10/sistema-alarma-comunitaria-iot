@@ -13,7 +13,6 @@
 
 Plataforma integral de gestión de **alarmas y sirenas comunitarias por sector** que conecta dispositivos físicos en campo con una aplicación móvil Android nativa y un backend contenerizado en la nube. Permite autenticar vecinos y administradores, administrar sectores y dispositivos, supervisar conectividad y nivel de señal en tiempo real, activar o apagar sirenas individuales con confirmación bidireccional, intercambiar mensajería vecinal y distribuir alertas push críticas con sirena sonora continua.
 
-* **Periodo:** Noviembre de 2026.
 * **Problema resuelto:** Centralizar la activación remota, trazable y autorizada de sirenas comunitarias reduciendo falsas alarmas, sincronizando el estado reflejado en la aplicación con la confirmación real del hardware en campo y alertando instantáneamente a todo el sector aun con el teléfono bloqueado.
 * **Alcance técnico:** Solución completa en **.NET 10** (ASP.NET Core Web API + app Android nativa sin MAUI), comunicación en tiempo real con **SignalR**, control IoT con **MQTT** y *Last Will and Testament* (LWT), persistencia en **SQL Server** con migraciones EF Core, alertas críticas con **Firebase Cloud Messaging (FCM)** y despliegue en contenedores **Docker**.
 
